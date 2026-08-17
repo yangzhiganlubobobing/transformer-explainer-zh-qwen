@@ -1,0 +1,10 @@
+{
+  "model_type": "qwen2",
+  "architectures": [
+    "Qwen2ForCausalLM"
+  ],
+  "vocab_size": 151936,
+  "tokenizer_class": "Qwen2Tokenizer",
+  "bos_token_id": 151643,
+  "eos_token_id": 151645
+}

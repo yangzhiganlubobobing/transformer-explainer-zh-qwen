@@ -1,0 +1,454 @@
+node.exe : DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (DEPRECATION WAR...art Sass 3.0.0.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\Alert.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\common\TextbookTooltip.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\HeadStack.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\common\MatrixSvg.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\AttentionMatrix.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\Attention.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\AttentionPanel.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\BlockTransition.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\common\VectorCanvas.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\common\HelpPopover.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\Embedding.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\common\Slider.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\Temperature.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\Sampling.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\InputForm.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\ProbabilityBars.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\popovers\SoftmaxPopover.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\common\WeightPopoverCard.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\popovers\LogitWeightPopover.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\LinearSoftmax.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\Operation.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\popovers\CommonPopover.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\popovers\DropoutPopover.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\popovers\LayerNormPopover.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\popovers\ResidualPopover.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\OperationGroup.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\Mlp.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\ModelLoadingOverlay.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\QKV.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\SubsequentBlocks.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\Topbar.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\popovers\QKVWeightPopover.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\popovers\AttentionWeightPopover.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\popovers\MLPWeightPopover.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\popovers\MLPDownWeightPopover.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\WeightPopovers.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\article\Article.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\popovers\PositionalEncodingPopover.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\textbook\TextbookNavigation.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\textbook\TextbookCard.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\components\textbook\Textbook.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\routes\+layout.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\routes\+page.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import 'variables.scss';
+  │         ^^^^^^^^^^^^^^^^
+  ╵
+    src\routes\infolens\+page.svelte.vite-preprocess.scss 1:9  root stylesheet
+
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please up
+date: `npm i baseline-browser-mapping@latest -D`
+Browserslist: browsers data (caniuse-lite) is 11 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+====================================
+[33msvelte-check found 0 errors and 77 warnings in 25 files
+[39m

@@ -1,0 +1,6 @@
+{
+  "eos_token": "<|im_end|>",
+  "pad_token": "<|endoftext|>",
+  "unk_token": null,
+  "bos_token": null
+}

@@ -1,0 +1,35 @@
+.DS_Store
+node_modules
+/build
+/.svelte-kit
+/package
+.trae
+.env
+.env.*
+!.env.example
+.vercel
+.output
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+yarn.lock
+
+__pycache__
+
+params_output
+
+# 修复0b：HuggingFace 下载的模型权重与 ONNX 分块（downloaded_models/），体积巨大不入库。
+# 用户克隆后自行运行脚本生成：
+#   0.6B：python src/utils/model/export_qwen3_onnx.py + chunk_onnx.py（分块）
+#   4B：python src/utils/model/setup_qwen3_4b.py（下载→导出→分卷→分块一键完成）
+#   GPT-2：python src/utils/model/export_to_onnx.py + chunk.py（休眠资产，同模式管理）
+/downloaded_models/
+
+# 修复0：历史分块目录防回迁（曾位于 static/ 下，已迁移；再次出现也不入库）
+/static/model-qwen3/
+/static/model-qwen3-4b/
+# 迁移修复：GPT-2 分块同样自 static/model-v2/ 迁至 downloaded_models/model-gpt2/
+/static/model-v2/
+
+# 修复0：第三方参考项目（InfoLens 原版源码，含独立 git 仓库，不随本项目上传）
+/InfoLens-main/
+static/consent-form.pdf
